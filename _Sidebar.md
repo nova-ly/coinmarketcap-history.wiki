@@ -1,0 +1,1 @@
+https://github.com/nova-ly/coinmarketcap-history.wiki.git
